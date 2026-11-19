@@ -1,6 +1,6 @@
 # Other tools
 
-[Back to Home](Home). Each tool has a full section in the [README](https://github.com/UnlokMedia/UnlokMayaToolbox/blob/main/README.md).
+[Back to Quickstart](Home). Each tool has a full section in the [README](https://github.com/UnlokMedia/UnlokMayaToolbox/blob/main/README.md).
 
 | Tool | Tab | What it's for |
 | --- | --- | --- |

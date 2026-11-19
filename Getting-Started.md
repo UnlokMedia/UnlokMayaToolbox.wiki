@@ -1,6 +1,6 @@
 # Getting started
 
-[Back to Home](Home)
+[Back to Quickstart](Home)
 
 ## Run it (any machine)
 
