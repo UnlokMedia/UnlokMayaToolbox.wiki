@@ -1,6 +1,6 @@
 **Unlok Toolbox**
 
-- [Home](Home)
+- [Quickstart](Home)
 - [Getting started](Getting-Started)
 - [Roof](Roof)
 - [Scatter](Scatter)
